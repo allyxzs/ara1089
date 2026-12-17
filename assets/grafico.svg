@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="sans-serif">
+<rect width="900" height="380" fill="#070b16"/>
+<text x="40" y="48" font-size="24" font-weight="bold" fill="#eef2ff">ARA 1089 · Public Lighting Lab</text>
+<text x="40" y="76" font-size="14" fill="#9aa7c7">Energy per year (kWh), same street, dimming 30% — demo scenario</text>
+<text x="40" y="140" font-size="16" fill="#eef2ff">LED 60 W</text>
+<rect x="230" y="120" width="500" height="26" rx="13" fill="#ffffff" opacity="0.08"/>
+<rect x="230" y="120" width="120.0" height="26" rx="13" fill="#b18cff"/>
+<text x="746" y="140" font-size="15" font-weight="bold" fill="#b18cff">211,554</text>
+<text x="40" y="212" font-size="16" fill="#eef2ff">Sodium 150 W</text>
+<rect x="230" y="192" width="500" height="26" rx="13" fill="#ffffff" opacity="0.08"/>
+<rect x="230" y="192" width="300.0" height="26" rx="13" fill="#ffb35c"/>
+<text x="746" y="212" font-size="15" font-weight="bold" fill="#ffb35c">528,885</text>
+<text x="40" y="284" font-size="16" fill="#eef2ff">Halogen 250 W</text>
+<rect x="230" y="264" width="500" height="26" rx="13" fill="#ffffff" opacity="0.08"/>
+<rect x="230" y="264" width="500.0" height="26" rx="13" fill="#ff6b6b"/>
+<text x="746" y="284" font-size="15" font-weight="bold" fill="#ff6b6b">881,475</text>
+</svg>
